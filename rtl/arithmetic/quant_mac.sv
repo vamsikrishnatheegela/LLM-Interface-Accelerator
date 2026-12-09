@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 // Signed INT4/INT8 MAC. precision_i=0: INT8; precision_i=1: signed low-nibble INT4.
 // Accumulator wraps modulo 2^ACC_WIDTH. valid_o is a one-cycle registered pulse.
 module quant_mac #(parameter int ACC_WIDTH=32) (
