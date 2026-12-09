@@ -1,0 +1,16 @@
+build/
+results/
+*.vcd
+*.fst
+*.vvp
+*.log
+*.rpt
+*.gds
+*.lef
+*.def
+*.odb
+*.spef
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
